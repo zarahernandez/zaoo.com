@@ -1,0 +1,295 @@
+:root{
+    --blanco: #D9D9D9;
+    --rosa: #8C2A2A;
+    --paloderosa: #BF3945;
+    --rojooscuro: #400101;
+
+    --fuente-principal: "Unbounded", sans-serif;
+    --tamano-principal: 3.8rem;
+}
+
+
+html{
+    font-size: 62.5%;
+    box-sizing: border-box;
+}
+
+*, *:before, *:after {
+  box-sizing: inherit;
+}
+
+body{
+  font-family: var(--fuente-principal);
+  font-weight: 700;
+  background-image: linear-gradient(to top, #D9D9D9 0%, var(--blanco) 100%);
+}
+
+
+h1{
+    font-size: 3.8rem;
+}
+
+h2{
+    font-size: 2.8rem;
+}
+
+h3{
+    font-size: 1.8rem;
+}
+
+h1,h2,h3{
+    text-align: center;
+}
+
+
+.titulo{
+    text-align: center;
+    font-size: var(--tamano-principal);
+    color: var(--rojooscuro);
+}
+
+.titulo span{
+    font-size: 2rem;
+    color: var(--rojooscuro);
+}
+
+
+.nav-bg{
+    background-color: var(--rosa);
+}
+
+.navegacion-principal{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+@media(min-width: 768px) {
+  .navegacion-principal{
+    flex-direction: row;
+  }
+}
+
+.navegacion-principal a{
+    color: var(--blanco);
+    text-decoration: none;
+    padding: 1rem;
+    font-size: 2rem;
+}
+
+.navegacion-principal a:hover{
+    background-color: var(--paloderosa);
+    color: var(--rojooscuro);
+    border-radius: 10px; 
+}
+
+
+.contenedor{
+    max-width: 120rem;
+    margin: 0 auto;
+}
+
+
+.hero{
+    background-image:url(../IMG/BANNER_BLANCO.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 450px;
+    position: relative;
+    margin-bottom: 2rem;
+}
+
+.contenido-hero{
+    position: absolute;
+    background-color: #00000097;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.contenido-hero h2, 
+.contenido-hero p {
+    color: var(--blanco);
+}
+
+
+.boton{
+    background-color: var(--rojooscuro);
+    color: var(--blanco);
+    padding: 1rem;
+    margin-top: 1rem;
+    font-size: 2rem;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-weight: bold;
+    border-radius: 5rem;
+    width: 90%;
+    text-align: center;
+}
+
+.contenido-hero a:hover{
+    background-color: var(--paloderosa);
+}
+
+@media(min-width: 768px) {
+    .boton {
+        width: auto;
+    }
+}
+
+
+.sombra{
+    box-shadow: 0px 5px 22px rgba(117,109,109,1);
+    padding: 2rem;
+    background-color: white;
+}
+
+
+.DESCUBRIR{
+    display: flex;
+    flex-direction: column;
+    padding: 2rem;
+}
+
+
+@media(min-width: 768px) {
+  .DESCUBRIR {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+  }
+}
+
+
+.item{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 2rem;
+}
+
+
+.DESCUBRIR h3{
+    color: var(--rojooscuro);
+    font-weight: normal;
+    margin-bottom: 1rem;
+}
+
+.DESCUBRIR p{
+    line-height: 2;
+}
+
+
+.icons{
+    height: 15rem;
+    width: 15rem;
+    background-color: var(--rosa);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 1.5rem 0;
+}
+.formulario fieldset{
+    border: none;
+}
+
+
+.campo{
+    margin-bottom: 1rem;
+    opacity: 0;
+    transform: translateY(30px);
+    animation: aparecerCampos 0.8s ease forwards;
+}
+
+
+.campo:nth-child(1) { animation-delay: 0.6s; }
+.campo:nth-child(2) { animation-delay: 0.8s; }
+.campo:nth-child(3) { animation-delay: 1s; }
+.campo:nth-child(4) { animation-delay: 1.2s; }
+
+.campo label{
+    color: var(--rosa);
+    font-weight: bold;
+    margin-bottom: .5rem;
+    display: block;
+}
+
+.campo input[type="text"],
+.campo input[type="tel"]{
+    background-color: var(--paloderosa);
+}
+
+.input-text{
+    width: 100%;
+    border: none;
+    padding: 1.5rem;
+    border-radius: 0.5rem;
+}
+
+
+.w-100{width: 100%;}
+
+.flex{
+    display: flex;
+}
+
+.alinear-derecha{
+    justify-content: flex-end;
+}
+
+@media(min-width: 768px) {
+    .w-100{width: auto;}
+}
+
+
+.campo textarea{
+    height: 20rem;
+}
+
+
+@media(min-width: 768px) {
+  .contenedor-campos{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    column-gap: 1rem;
+    grid-template-rows: auto auto 20rem;
+  }
+}
+
+.campo:nth-child(3),
+.campo:nth-child(4){
+    grid-column: 1/3;
+}
+
+
+.footer{
+    text-align: center;
+    color: var(--rojooscuro);
+    font-weight: 500;
+}
+
+
+@keyframes aparecerFormulario {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes aparecerCampos {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.input-text:focus {
+    outline: none;
+    transform: scale(1.02);
+    transition: 0.3s ease;
+}
